@@ -1,6 +1,6 @@
 <!----------------------------------- Banner Section ------------------------------------>
 
-[![MasterHead](https://user-images.githubusercontent.com/97781422/185549684-8443257c-c202-440f-b506-6993049e941f.jpg)](https://manish9427.github.io/)
+[![MasterHead](https://github.com/user-attachments/assets/332dea8a-d71e-49e6-92ea-a820c54cbb2f)](https://manish9427.github.io/)
 
 <!----------------------------------- Heading Section ------------------------------------>
 
