@@ -1,6 +1,6 @@
 <!----------------------------------- Banner Section ------------------------------------>
 
-[![MasterHead](https://github.com/user-attachments/assets/332dea8a-d71e-49e6-92ea-a820c54cbb2f)](https://manish9427.github.io/)
+[![MasterHead](assets/MERN.jpg)](https://manish9427.github.io/)
 
 <!----------------------------------- Heading Section ------------------------------------>
 
@@ -20,7 +20,7 @@
 
 # 💫 About Me
 
-<img align="right" src="assets/MERN.jpg" alt="MERN Stack" width="40%" />
+<img align="right" src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif" alt="Developer" width="40%" />
 
 * 👨‍💻 Versatile **Full Stack Software Engineer** with **2.6 years of experience** designing, developing, and scaling web applications and microservices using **Node.js, Express.js, TypeScript, React.js, and Next.js**.
 * 🚀 Proven expertise across the entire software delivery lifecycle, building **multi-region, multilingual portals** deployed across **16 countries** with **JSON-based internationalization (i18n)**.
