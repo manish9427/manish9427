@@ -253,14 +253,14 @@ I actively use modern AI-assisted development tools to improve productivity acro
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
-  <a href="https://github.com/manish9427/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manish9427&langs_count=8&count_private=true&layout=compact&theme=react&hide_border=true&bg_color=0D1117" alt="Manish Verma Top Languages"/>
+  <a href="https://github.com/manish9427?tab=repositories">
+    <img src="https://skillicons.dev/icons?i=ts,js,java,py,react,next,node,postgres,mongodb,redis,aws" alt="Top Languages & Stack"/>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/manish9427/github-readme-streak-stats">
-    <img src="https://github-readme-stats.vercel.app/api?username=manish9427&show_icons=true&locale=en&theme=react&hide_border=true&bg_color=0D1117" alt="GitHub Streak"/>
+  <a href="https://github.com/manish9427">
+    <img src="https://streak-stats.demolab.com/?user=manish9427&theme=react&hide_border=true&bg_color=0D1117" alt="GitHub Streak"/>
   </a>
 </p>
 
@@ -275,7 +275,9 @@ I actively use modern AI-assisted development tools to improve productivity acro
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=manish9427&theme=vue" alt="GitHub Trophies"/>
+  <a href="https://github.com/manish9427">
+    <img src="https://trophy.maurrod.dev/?username=manish9427&theme=vue" alt="GitHub Trophies"/>
+  </a>
 </p>
 
 ---
