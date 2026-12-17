@@ -1,6 +1,6 @@
 <!----------------------------------- Banner Section ------------------------------------>
 
-[![MasterHead](assets/MERN.jpg)](https://manish9427.github.io/)
+[![Stack Banner](assets/stack-banner.svg)](https://manish9427.github.io/)
 
 <!----------------------------------- Heading Section ------------------------------------>
 
